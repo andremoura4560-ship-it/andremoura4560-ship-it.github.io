@@ -1,4 +1,4 @@
-# andremoura4560-ship-it.github.io
+
 export default function PortfolioAndreMoura() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-900 to-black text-white font-sans">
